@@ -1,0 +1,2181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVIDIA Generative AI LLM Certification Study Guide</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #76b900;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #76b900;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 25px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .weight {
+            font-weight: bold;
+            color: #76b900;
+        }
+        .course-ref {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-left: 4px solid #76b900;
+            margin: 15px 0;
+        }
+        .reading-list {
+            background-color: #fffacd;
+            padding: 15px;
+            border-left: 4px solid #ffa500;
+            margin: 15px 0;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .question {
+            background-color: #e8f4fd;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #1e90ff;
+        }
+        .options {
+            margin-left: 20px;
+        }
+        .answer {
+            background-color: #d4edda;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 3px;
+            display: none;
+        }
+        .show-answer {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .show-answer:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>NVIDIA-Certified Associate | Generative AI LLM Exam Study Guide</h1>
+
+        <div class="section">
+            <h2>Core Machine Learning and AI Knowledge <span class="weight">Exam Weight: 30%</span></h2>
+            <p>Knowledge of algorithms, conventions, and techniques that allow computers to learn from and make predictions or decisions based on data.</p>
+
+            <h3>Key Topics:</h3>
+            <ul>
+                <li>1.1 Assist in deployment and evaluation of model scalability, performance, and reliability under the supervision of senior team members.</li>
+                <li>1.2 Awareness of the process of extracting insights from large datasets using data mining, data visualization, and similar techniques.</li>
+                <li>1.3 Build LLM use cases such as retrieval-augmented generation (RAG), chatbots, and summarizers.</li>
+                <li>1.4 Curate and embed content datasets for RAGs.</li>
+                <li>1.5 Familiarity with the fundamentals of machine learning (e.g., feature engineering, model comparison, cross validation).</li>
+                <li>1.6 Familiarity with the capabilities of Python natural language packages (spaCy, NumPy, vector databases, etc.).</li>
+                <li>1.7 Read research papers (articles, conference papers, etc.) to identify emerging LLM trends and technologies.</li>
+                <li>1.8 Select and use models to create text embeddings.</li>
+                <li>1.9 Use prompt engineering principles to create prompts to achieve desired results.</li>
+                <li>1.10 Use Python packages (spaCy, NumPy, Keras, etc.) to implement specific traditional machine learning analyses.</li>
+            </ul>
+
+            <div class="course-ref">
+                <h3>NVIDIA Course Objectives</h3>
+                <p><strong>Course reference: Fundamentals of Deep Learning, Getting Started With Deep Learning</strong></p>
+                <ul>
+                    <li>Learn the fundamental techniques and tools required to train a deep learning model.</li>
+                    <li>Gain experience with common deep learning data types and model architectures.</li>
+                    <li>Leverage transfer learning between models to achieve efficient results with less data and computation.</li>
+                </ul>
+                <p><strong>Course reference: Introduction to Transformer-Based Natural Language Processing</strong></p>
+                <ul>
+                    <li>Learn how transformers are used as the building blocks of modern LLMs.</li>
+                </ul>
+                <p><strong>Course reference: Building Transformer-Based Natural Language Processing Applications</strong></p>
+                <ul>
+                    <li>Understand how transformers are used as the basic building blocks of modern LLMs for NLP applications.</li>
+                    <li>See how self-supervision improves upon the transformer architecture in BERT, Megatron, and other LLM variants for superior NLP results.</li>
+                </ul>
+                <p><strong>Course reference: Fundamentals of Accelerated Data Science</strong></p>
+                <ul>
+                    <li>Utilize a wide variety of machine learning algorithms, including XGBoost, for different data science problems.</li>
+                    <li>Learn and apply powerful graph algorithms to analyze complex networks with NetworkX and cuGraph.</li>
+                </ul>
+                <p><strong>Course reference: Building LLM Applications With Prompt Engineering</strong></p>
+                <ul>
+                    <li>Understand how to apply iterative prompt engineering best practices to create LLM-based applications for various language-related tasks.</li>
+                </ul>
+                <p><strong>Course reference: Rapid Application Development With Large Language Models (LLMs)</strong></p>
+                <ul>
+                    <li>Use encoder models for tasks like semantic analysis, embedding, question-answering, and zero-shot classification.</li>
+                    <li>Work with conditioned decoder-style models to take in and generate interesting data formats, styles, and modalities.</li>
+                </ul>
+            </div>
+
+            <div class="reading-list">
+                <h3>Suggested Readings</h3>
+                <ul>
+                    <li>Attention Is All You Need</li>
+                    <li>End-to-End AI for NVIDIA-Based PCs: Transitioning AI Models With ONNX, NVIDIA Technical Blog</li>
+                    <li>Generative AI—What Is It and How Does it Work?</li>
+                    <li>Activation Function</li>
+                    <li>Implementing Deep Learning Methods and Feature Engineering for Text Data</li>
+                    <li>Autoregressive Model</li>
+                    <li>What Are Foundation Models?, NVIDIA Blog</li>
+                    <li>LoRA: Low-Rank Adaptation of Large Language Models</li>
+                    <li>Generative AI Research Spotlight: Demystifying Diffusion-Based Models, NVIDIA Technical Blog</li>
+                    <li>Training Hidden Units With Back Propagation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Data Analysis <span class="weight">Exam Weight: 14%</span></h2>
+            <p>Inspecting, cleansing, transforming, and modeling data with the goal of discovering useful information, informing conclusions, and supporting decision-making.</p>
+
+            <h3>Key Topics:</h3>
+            <ul>
+                <li>2.1 Awareness of the process of extracting insights from large datasets using data mining, data visualization, and similar techniques.</li>
+                <li>2.2 Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.</li>
+                <li>2.3 Conduct data analysis under the supervision of a senior team member.</li>
+                <li>2.4 Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.</li>
+                <li>2.5 Identify relationships and trends or any factors that could affect the results of research.</li>
+            </ul>
+
+            <div class="course-ref">
+                <h3>NVIDIA Course Objectives</h3>
+                <p><strong>Course reference: Fundamentals of Deep Learning, Getting Started With Deep Learning</strong></p>
+                <ul>
+                    <li>Enhance datasets through data augmentation to improve model accuracy.</li>
+                </ul>
+                <p><strong>Course reference: Introduction to Transformer-Based Natural Language Processing</strong></p>
+                <ul>
+                    <li>Use transformer-based models for text classification.</li>
+                    <li>Apply LLMs for named-entity recognition (NER).</li>
+                    <li>Utilize transformer models for author attribution.</li>
+                </ul>
+                <p><strong>Course reference: Building Transformer-Based Natural Language Processing Applications</strong></p>
+                <ul>
+                    <li>How to leverage pretrained, modern LLM models to solve multiple NLP tasks, such as text classification, named-entity recognition, and question-answering.</li>
+                </ul>
+                <p><strong>Course reference: Building LLM Applications With Prompt Engineering</strong></p>
+                <ul>
+                    <li>Be proficient in using LangChain to organize and compose LLM workflows.</li>
+                </ul>
+                <p><strong>Course reference: Rapid Application Development With Large Language Models (LLMs)</strong></p>
+                <ul>
+                    <li>Explore using LangChain and LangGraph for orchestrating data pipelines and environment-enabled agents.</li>
+                </ul>
+                <p><strong>Course reference: Fundamentals of Accelerated Data Science</strong></p>
+                <ul>
+                    <li>Use cuDF to accelerate pandas, Polars, and Dask for analyzing datasets of all sizes efficiently.</li>
+                    <li>Perform multiple analysis tasks on massive datasets to stave off a simulated epidemic outbreak affecting the UK.</li>
+                </ul>
+            </div>
+
+            <div class="reading-list">
+                <h3>Suggested Readings</h3>
+                <ul>
+                    <li>RAPIDS</li>
+                    <li>cuML 24.04.00 documentation</li>
+                    <li>GPU Accelerated Data Science With RAPIDS</li>
+                    <li>Data Exploration</li>
+                    <li>Stemming and Lemmatizing With sklearn Vectorizers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Experimentation <span class="weight">Exam Weight: 22%</span></h2>
+            <p>The study of how to perform, evaluate, and interpret experiments, including AI model evaluation and the use of human subjects in labeling or reinforcement learning from human feedback (RLHF).</p>
+
+            <h3>Key Topics:</h3>
+            <ul>
+                <li>3.1 Awareness of the process of extracting insights from large datasets using data mining, data visualization, and similar techniques.</li>
+                <li>3.2 Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.</li>
+                <li>3.3 Conduct data analysis under the supervision of a senior team member.</li>
+                <li>3.4 Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.</li>
+                <li>3.5 Identify relationships and trends or any factors that could affect the results of research.</li>
+            </ul>
+
+            <div class="course-ref">
+                <h3>NVIDIA Course Objectives</h3>
+                <p><strong>Course reference: Fundamentals of Deep Learning, Getting Started With Deep Learning</strong></p>
+                <ul>
+                    <li>Build confidence to take on your own project with a modern deep learning framework.</li>
+                    <li>Leverage transfer learning between models to achieve efficient results with less data and computation.</li>
+                </ul>
+                <p><strong>Course reference: Introduction to Transformer-Based Natural Language Processing</strong></p>
+                <ul>
+                    <li>Experiment with transformer-based models for various NLP tasks.</li>
+                    <li>Test and compare model performance on question-answering tasks.</li>
+                </ul>
+                <p><strong>Course reference: Building Transformer-Based Natural Language Processing Applications</strong></p>
+                <ul>
+                    <li>Leverage pretrained, modern NLP models to solve multiple tasks, such as text classification, NER, and question-answering.</li>
+                </ul>
+                <p><strong>Course reference: Fundamentals of Accelerated Data Science</strong></p>
+                <ul>
+                    <li>Learn and apply powerful graph algorithms to analyze complex networks with NetworkX and cuGraph.</li>
+                </ul>
+                <p><strong>Course reference: Rapid Application Development With Large Language Models (LLMs)</strong></p>
+                <ul>
+                    <li>Find, pull in, and experiment with the HuggingFace model repository and Transformers API.</li>
+                </ul>
+                <p><strong>Course reference: Building LLM Applications With Prompt Engineering</strong></p>
+                <ul>
+                    <li>Be proficient in using LangChain to organize and compose LLM workflows.</li>
+                </ul>
+            </div>
+
+            <div class="reading-list">
+                <h3>Suggested Readings</h3>
+                <ul>
+                    <li>How to Conduct A/B Testing in Machine Learning?</li>
+                    <li>Inference Optimization</li>
+                    <li>Zero-Shot Testing</li>
+                    <li>Speech and Language Processing</li>
+                    <li>Machine Translation methods</li>
+                    <li>Hallucinations in Large Language Models</li>
+                    <li>General Language Understanding Evaluation</li>
+                    <li>Evaluating RAG Applications</li>
+                    <li>Cross-Validation in Machine Learning</li>
+                    <li>Benchmarking Elementary Language Tasks</li>
+                    <li>Building Transformer-Based Natural Language Processing Applications</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Software Development <span class="weight">Exam Weight: 24%</span></h2>
+            <p>Create, maintain, and test software.</p>
+
+            <h3>Key Topics:</h3>
+            <ul>
+                <li>4.1 Assist in the deployment and evaluations of model scalability, performance, and reliability under the supervision of senior team member.</li>
+                <li>4.2 Build LLM use cases such as RAGs, chatbots, and summarizers.</li>
+                <li>4.3 Familiarity with the capabilities of Python natural language packages (spaCy, NumPy, vector databases, etc.).</li>
+                <li>4.4 Identify system data, hardware, or software components required to meet user needs.</li>
+                <li>4.5 Monitor functioning of data collection, experiments, and other software processes.</li>
+                <li>4.6 Use Python packages (spaCy, NumPy, Keras, etc.) to implement specific traditional machine learning analyses.</li>
+                <li>4.7 Write software components or scripts under the supervision of a senior team member.</li>
+            </ul>
+
+            <div class="course-ref">
+                <h3>NVIDIA Course Objectives</h3>
+                <p><strong>Course reference: Fundamentals of Deep Learning, Getting Started With Deep Learning</strong></p>
+                <ul>
+                    <li>Gain experience with common deep learning data types and model architectures.</li>
+                    <li>Build confidence to take on your own project with a modern deep learning framework.</li>
+                </ul>
+                <p><strong>Course reference: Introduction to Transformer-Based Natural Language Processing</strong></p>
+                <ul>
+                    <li>Implement transformer-based models for different NLP applications.</li>
+                    <li>Develop solutions for text classification, NER, author attribution, and question-answering using LLMs.</li>
+                </ul>
+                <p><strong>Course reference: Building Transformer-Based Natural Language Processing Applications</strong></p>
+                <ul>
+                    <li>Manage inference challenges and deploy refined models for live applications.</li>
+                </ul>
+                <p><strong>Course reference: Fundamentals of Accelerated Data Science</strong></p>
+                <ul>
+                    <li>Deploy machine learning models on a Triton Inference Server to deliver optimal performance.</li>
+                </ul>
+                <p><strong>Course reference: Rapid Application Development With Large Language Models (LLMs)</strong></p>
+                <ul>
+                    <li>Kick-start and guide generative AI solutions for safe, effective, and scalable natural data tasks.</li>
+                </ul>
+                <p><strong>Course reference: Building LLM Applications With Prompt Engineering</strong></p>
+                <ul>
+                    <li>Write application code to harness LLMs for generative tasks, document analysis, chatbot applications, and more.</li>
+                </ul>
+            </div>
+
+            <div class="reading-list">
+                <h3>Suggested Readings</h3>
+                <ul>
+                    <li>TensorRT—Get Started, NVIDIA Developer</li>
+                    <li>Best Practices—NVIDIA NeMo</li>
+                    <li>Mastering LLM Techniques: Customization, NVIDIA Technical Blog</li>
+                    <li>Achieving FP32 Accuracy for INT8 Inference Using Quantization-Aware Training With NVIDIA TensorRT</li>
+                    <li>NCCL: Accelerated Multi-GPU Collective Communications</li>
+                    <li>Technologies Behind Distributed Deep Learning: AllReduce, Preferred Networks Research & Development</li>
+                    <li>Visual Intuition on Ring—Allreduce for Distributed Deep Learning, by Edir Garcia Lazo, Towards Data Science</li>
+                    <li>Big Data? Datasets to the Rescue!, Hugging Face NLP Course</li>
+                    <li>Deep Learning Scaling Is Predictable, Empirically</li>
+                    <li>BERT: Pretraining of Deep Bidirectional Transformers for Language Understanding</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Additional Practice Questions (Internet-Sourced)</h2>
+            <p>These questions are compiled from various online sources including NVIDIA documentation, practice exams, and certification study guides.</p>
+
+            <div class="question">
+                <h3>Transformer Architecture</h3>
+                <p>What is the key innovation in the transformer architecture that allows it to process sequences in parallel?</p>
+                <div class="options">
+                    <p>a) Recurrent neural networks</p>
+                    <p>b) Self-attention mechanism</p>
+                    <p>c) Convolutional neural networks</p>
+                    <p>d) Long short-term memory</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(16)">Show Answer</button>
+                <div class="answer" id="answer16">
+                    <strong>Answer: b) Self-attention mechanism</strong><br>
+                    Explanation: Self-attention allows each position in the sequence to attend to all other positions simultaneously, enabling parallel processing unlike RNNs.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>RAG Implementation</h3>
+                <p>Which component is essential for implementing Retrieval-Augmented Generation (RAG)?</p>
+                <div class="options">
+                    <p>a) Vector database</p>
+                    <p>b) Convolutional layers</p>
+                    <p>c) Recurrent networks</p>
+                    <p>d) Decision trees</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(17)">Show Answer</button>
+                <div class="answer" id="answer17">
+                    <strong>Answer: a) Vector database</strong><br>
+                    Explanation: RAG requires a vector database to store and retrieve relevant document embeddings for augmenting LLM responses.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>NVIDIA RAPIDS</h3>
+                <p>What is the primary benefit of using NVIDIA RAPIDS for data science workflows?</p>
+                <div class="options">
+                    <p>a) Reduces memory usage</p>
+                    <p>b) Accelerates pandas operations on GPUs</p>
+                    <p>c) Converts Python to JavaScript</p>
+                    <p>d) Provides cloud storage solutions</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(18)">Show Answer</button>
+                <div class="answer" id="answer18">
+                    <strong>Answer: b) Accelerates pandas operations on GPUs</strong><br>
+                    Explanation: RAPIDS provides GPU-accelerated versions of pandas, scikit-learn, and other data science libraries.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Deployment</h3>
+                <p>Which NVIDIA tool is commonly used for deploying AI models in production environments?</p>
+                <div class="options">
+                    <p>a) cuDNN</p>
+                    <p>b) TensorRT</p>
+                    <p>c) CUDA</p>
+                    <p>d) cuBLAS</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(19)">Show Answer</button>
+                <div class="answer" id="answer19">
+                    <strong>Answer: b) TensorRT</strong><br>
+                    Explanation: TensorRT is NVIDIA's high-performance deep learning inference optimizer and runtime.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Prompt Engineering</h3>
+                <p>What is a key principle of effective prompt engineering for LLMs?</p>
+                <div class="options">
+                    <p>a) Using complex vocabulary</p>
+                    <p>b) Providing clear context and examples</p>
+                    <p>c) Making prompts as short as possible</p>
+                    <p>d) Avoiding specific instructions</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(20)">Show Answer</button>
+                <div class="answer" id="answer20">
+                    <strong>Answer: b) Providing clear context and examples</strong><br>
+                    Explanation: Effective prompts provide clear context, specific instructions, and examples to guide the LLM's response.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Cross-Validation</h3>
+                <p>What is the main purpose of k-fold cross-validation in machine learning?</p>
+                <div class="options">
+                    <p>a) To increase training data size</p>
+                    <p>b) To provide a robust estimate of model performance</p>
+                    <p>c) To reduce model complexity</p>
+                    <p>d) To speed up training</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(21)">Show Answer</button>
+                <div class="answer" id="answer21">
+                    <strong>Answer: b) To provide a robust estimate of model performance</strong><br>
+                    Explanation: Cross-validation helps assess how well a model generalizes to unseen data by testing on multiple data splits.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Transfer Learning</h3>
+                <p>In transfer learning, what are pre-trained models typically trained on?</p>
+                <div class="options">
+                    <p>a) Small, domain-specific datasets</p>
+                    <p>b) Large, general-purpose datasets</p>
+                    <p>c) Synthetic data only</p>
+                    <p>d) Real-time streaming data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(22)">Show Answer</button>
+                <div class="answer" id="answer22">
+                    <strong>Answer: b) Large, general-purpose datasets</strong><br>
+                    Explanation: Pre-trained models learn general features from large datasets like ImageNet or web text corpora.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Bias in AI</h3>
+                <p>What is a common source of bias in AI systems?</p>
+                <div class="options">
+                    <p>a) Using balanced datasets</p>
+                    <p>b) Training on unrepresentative data</p>
+                    <p>c) Implementing fairness constraints</p>
+                    <p>d) Using diverse evaluation metrics</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(23)">Show Answer</button>
+                <div class="answer" id="answer23">
+                    <strong>Answer: b) Training on unrepresentative data</strong><br>
+                    Explanation: AI models can inherit biases from training data that doesn't represent the target population adequately.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>NVIDIA Triton</h3>
+                <p>What is NVIDIA Triton Inference Server primarily used for?</p>
+                <div class="options">
+                    <p>a) Training large language models</p>
+                    <p>b) Deploying AI models at scale</p>
+                    <p>c) Data preprocessing</p>
+                    <p>d) Model compression</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(24)">Show Answer</button>
+                <div class="answer" id="answer24">
+                    <strong>Answer: b) Deploying AI models at scale</strong><br>
+                    Explanation: Triton Inference Server is designed for deploying AI models from multiple frameworks with high performance.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>LoRA</h3>
+                <p>What does LoRA (Low-Rank Adaptation) primarily help with in LLM fine-tuning?</p>
+                <div class="options">
+                    <p>a) Reducing inference latency</p>
+                    <p>b) Reducing memory requirements for fine-tuning</p>
+                    <p>c) Improving model accuracy</p>
+                    <p>d) Increasing model size</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(25)">Show Answer</button>
+                <div class="answer" id="answer25">
+                    <strong>Answer: b) Reducing memory requirements for fine-tuning</strong><br>
+                    Explanation: LoRA allows fine-tuning large models with significantly less memory by training only low-rank adaptations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Named Entity Recognition</h3>
+                <p>Which transformer-based approach is commonly used for Named Entity Recognition (NER)?</p>
+                <div class="options">
+                    <p>a) Token classification</p>
+                    <p>b) Sequence generation</p>
+                    <p>c) Image classification</p>
+                    <p>d) Regression</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(26)">Show Answer</button>
+                <div class="answer" id="answer26">
+                    <strong>Answer: a) Token classification</strong><br>
+                    Explanation: NER is typically implemented as a token classification task where each token is labeled with entity types.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Augmentation</h3>
+                <p>What is a common data augmentation technique for image data?</p>
+                <div class="options">
+                    <p>a) Adding random noise to text</p>
+                    <p>b) Rotating and flipping images</p>
+                    <p>c) Shuffling word order</p>
+                    <p>d) Changing audio pitch</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(27)">Show Answer</button>
+                <div class="answer" id="answer27">
+                    <strong>Answer: b) Rotating and flipping images</strong><br>
+                    Explanation: Common image augmentations include rotations, flips, crops, and color transformations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>A/B Testing</h3>
+                <p>What is the primary goal of A/B testing in machine learning model evaluation?</p>
+                <div class="options">
+                    <p>a) To compare two different models</p>
+                    <p>b) To validate model performance on training data</p>
+                    <p>c) To reduce model complexity</p>
+                    <p>d) To increase training speed</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(28)">Show Answer</button>
+                <div class="answer" id="answer28">
+                    <strong>Answer: a) To compare two different models</strong><br>
+                    Explanation: A/B testing compares the performance of two models (A and B) on the same task to determine which performs better.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Foundation Models</h3>
+                <p>What is a key characteristic of foundation models?</p>
+                <div class="options">
+                    <p>a) They are trained on small, specific datasets</p>
+                    <p>b) They can be adapted to multiple downstream tasks</p>
+                    <p>c) They require extensive fine-tuning for each task</p>
+                    <p>d) They are limited to single modalities</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(29)">Show Answer</button>
+                <div class="answer" id="answer29">
+                    <strong>Answer: b) They can be adapted to multiple downstream tasks</strong><br>
+                    Explanation: Foundation models are large, general-purpose models that can be adapted to various tasks through fine-tuning or prompting.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Ethical AI</h3>
+                <p>What is reinforcement learning from human feedback (RLHF) primarily used for?</p>
+                <div class="options">
+                    <p>a) Reducing model size</p>
+                    <p>b) Aligning AI behavior with human values</p>
+                    <p>c) Increasing training speed</p>
+                    <p>d) Improving hardware performance</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(30)">Show Answer</button>
+                <div class="answer" id="answer30">
+                    <strong>Answer: b) Aligning AI behavior with human values</strong><br>
+                    Explanation: RLHF helps align AI models with human preferences and ethical considerations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Training</h3>
+                <p>What is the primary purpose of using learning rate schedules in deep learning training?</p>
+                <div class="options">
+                    <p>a) To increase training speed</p>
+                    <p>b) To prevent overfitting and improve convergence</p>
+                    <p>c) To reduce memory usage</p>
+                    <p>d) To increase model accuracy</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(31)">Show Answer</button>
+                <div class="answer" id="answer31">
+                    <strong>Answer: b) To prevent overfitting and improve convergence</strong><br>
+                    Explanation: Learning rate schedules help models converge better by reducing the learning rate over time.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Attention Mechanisms</h3>
+                <p>In transformer models, what does the attention mechanism compute?</p>
+                <div class="options">
+                    <p>a) The probability of each word in the vocabulary</p>
+                    <p>b) The relevance of each token to every other token</p>
+                    <p>c) The gradient of the loss function</p>
+                    <p>d) The optimal learning rate</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(32)">Show Answer</button>
+                <div class="answer" id="answer32">
+                    <strong>Answer: b) The relevance of each token to every other token</strong><br>
+                    Explanation: Attention computes how much focus each token should pay to other tokens in the sequence.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>GPU Memory</h3>
+                <p>What is gradient accumulation primarily used for in LLM training?</p>
+                <div class="options">
+                    <p>a) To speed up training</p>
+                    <p>b) To train larger batch sizes with limited GPU memory</p>
+                    <p>c) To reduce model accuracy</p>
+                    <p>d) To increase learning rate</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(33)">Show Answer</button>
+                <div class="answer" id="answer33">
+                    <strong>Answer: b) To train larger batch sizes with limited GPU memory</strong><br>
+                    Explanation: Gradient accumulation allows training with effectively larger batch sizes by accumulating gradients over multiple mini-batches.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Evaluation</h3>
+                <p>Which metric is most appropriate for evaluating a multi-class classification model?</p>
+                <div class="options">
+                    <p>a) Mean Absolute Error</p>
+                    <p>b) F1-Score (macro-averaged)</p>
+                    <p>c) Mean Squared Error</p>
+                    <p>d) R-squared</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(34)">Show Answer</button>
+                <div class="answer" id="answer34">
+                    <strong>Answer: b) F1-Score (macro-averaged)</strong><br>
+                    Explanation: Macro-averaged F1-score provides balanced evaluation across all classes in multi-class problems.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Preprocessing</h3>
+                <p>What is tokenization in the context of NLP?</p>
+                <div class="options">
+                    <p>a) Converting text to images</p>
+                    <p>b) Breaking text into smaller units like words or subwords</p>
+                    <p>c) Adding noise to text data</p>
+                    <p>d) Removing punctuation from text</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(35)">Show Answer</button>
+                <div class="answer" id="answer35">
+                    <strong>Answer: b) Breaking text into smaller units like words or subwords</strong><br>
+                    Explanation: Tokenization splits text into tokens that can be processed by language models.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Compression</h3>
+                <p>What is model quantization?</p>
+                <div class="options">
+                    <p>a) Increasing model size</p>
+                    <p>b) Reducing the precision of model weights</p>
+                    <p>c) Adding more layers to a model</p>
+                    <p>d) Training a model from scratch</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(36)">Show Answer</button>
+                <div class="answer" id="answer36">
+                    <strong>Answer: b) Reducing the precision of model weights</strong><br>
+                    Explanation: Quantization reduces memory usage and inference time by using lower-precision representations of weights.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Transfer Learning</h3>
+                <p>What is fine-tuning in the context of pre-trained models?</p>
+                <div class="options">
+                    <p>a) Training a model from scratch</p>
+                    <p>b) Updating model weights on a specific task using a small dataset</p>
+                    <p>c) Increasing model complexity</p>
+                    <p>d) Removing layers from a model</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(37)">Show Answer</button>
+                <div class="answer" id="answer37">
+                    <strong>Answer: b) Updating model weights on a specific task using a small dataset</strong><br>
+                    Explanation: Fine-tuning adapts pre-trained models to specific tasks with relatively small amounts of task-specific data.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Distributed Training</h3>
+                <p>What is data parallelism in distributed deep learning?</p>
+                <div class="options">
+                    <p>a) Splitting the model across multiple devices</p>
+                    <p>b) Replicating the model on multiple devices with different data batches</p>
+                    <p>c) Training different models on different datasets</p>
+                    <p>d) Using only one GPU for training</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(38)">Show Answer</button>
+                <div class="answer" id="answer38">
+                    <strong>Answer: b) Replicating the model on multiple devices with different data batches</strong><br>
+                    Explanation: Data parallelism involves copying the model to multiple devices and training on different data subsets.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>NLP Tasks</h3>
+                <p>What is the main difference between extractive and abstractive summarization?</p>
+                <div class="options">
+                    <p>a) Extractive uses keywords, abstractive generates new text</p>
+                    <p>b) Extractive selects existing sentences, abstractive creates new sentences</p>
+                    <p>c) Extractive is faster, abstractive is more accurate</p>
+                    <p>d) Extractive works on short texts, abstractive on long texts</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(39)">Show Answer</button>
+                <div class="answer" id="answer39">
+                    <strong>Answer: b) Extractive selects existing sentences, abstractive creates new sentences</strong><br>
+                    Explanation: Extractive summarization selects and combines existing sentences, while abstractive generates new text that captures the meaning.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Architecture</h3>
+                <p>What is the purpose of layer normalization in transformer models?</p>
+                <div class="options">
+                    <p>a) To increase model size</p>
+                    <p>b) To stabilize training and improve gradient flow</p>
+                    <p>c) To reduce inference speed</p>
+                    <p>d) To increase memory usage</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(40)">Show Answer</button>
+                <div class="answer" id="answer40">
+                    <strong>Answer: b) To stabilize training and improve gradient flow</strong><br>
+                    Explanation: Layer normalization helps stabilize the training process and allows for better gradient propagation.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Prompt Engineering</h3>
+                <p>What is chain-of-thought prompting?</p>
+                <div class="options">
+                    <p>a) Asking multiple questions in sequence</p>
+                    <p>b) Encouraging step-by-step reasoning in responses</p>
+                    <p>c) Using very long prompts</p>
+                    <p>d) Asking the model to explain its thought process</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(41)">Show Answer</button>
+                <div class="answer" id="answer41">
+                    <strong>Answer: b) Encouraging step-by-step reasoning in responses</strong><br>
+                    Explanation: Chain-of-thought prompting helps models break down complex problems into intermediate reasoning steps.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Optimization</h3>
+                <p>What is model pruning?</p>
+                <div class="options">
+                    <p>a) Adding more parameters to a model</p>
+                    <p>b) Removing less important weights or connections</p>
+                    <p>c) Training a model from scratch</p>
+                    <p>d) Increasing model complexity</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(42)">Show Answer</button>
+                <div class="answer" id="answer42">
+                    <strong>Answer: b) Removing less important weights or connections</strong><br>
+                    Explanation: Pruning reduces model size by removing weights that contribute little to the model's performance.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Evaluation Metrics</h3>
+                <p>What does BLEU score measure?</p>
+                <div class="options">
+                    <p>a) Model training speed</p>
+                    <p>b) Quality of machine-translated text</p>
+                    <p>c) Model memory usage</p>
+                    <p>d) Training data quality</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(43)">Show Answer</button>
+                <div class="answer" id="answer43">
+                    <strong>Answer: b) Quality of machine-translated text</strong><br>
+                    Explanation: BLEU (Bilingual Evaluation Understudy) measures the quality of machine-generated translations by comparing them to reference translations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>GPU Computing</h3>
+                <p>What is CUDA?</p>
+                <div class="options">
+                    <p>a) A type of neural network</p>
+                    <p>b) NVIDIA's parallel computing platform and programming model</p>
+                    <p>c) A machine learning framework</p>
+                    <p>d) A data visualization tool</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(44)">Show Answer</button>
+                <div class="answer" id="answer44">
+                    <strong>Answer: b) NVIDIA's parallel computing platform and programming model</strong><br>
+                    Explanation: CUDA enables developers to use NVIDIA GPUs for general-purpose computing.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Augmentation</h3>
+                <p>Which of the following is NOT a common text data augmentation technique?</p>
+                <div class="options">
+                    <p>a) Synonym replacement</p>
+                    <p>b) Random deletion</p>
+                    <p>c) Back translation</p>
+                    <p>d) Image rotation</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(45)">Show Answer</button>
+                <div class="answer" id="answer45">
+                    <strong>Answer: d) Image rotation</strong><br>
+                    Explanation: Image rotation is used for image data augmentation, not text data.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Deployment</h3>
+                <p>What is model serving?</p>
+                <div class="options">
+                    <p>a) Training models on large datasets</p>
+                    <p>b) Making trained models available for inference requests</p>
+                    <p>c) Visualizing model architectures</p>
+                    <p>d) Debugging model code</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(46)">Show Answer</button>
+                <div class="answer" id="answer46">
+                    <strong>Answer: b) Making trained models available for inference requests</strong><br>
+                    Explanation: Model serving provides an interface for applications to send inference requests to deployed models.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Loss Functions</h3>
+                <p>Which loss function is commonly used for multi-class classification problems?</p>
+                <div class="options">
+                    <p>a) Mean Squared Error</p>
+                    <p>b) Cross-Entropy Loss</p>
+                    <p>c) Mean Absolute Error</p>
+                    <p>d) Hinge Loss</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(47)">Show Answer</button>
+                <div class="answer" id="answer47">
+                    <strong>Answer: b) Cross-Entropy Loss</strong><br>
+                    Explanation: Cross-entropy loss measures the difference between predicted and actual probability distributions for classification.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Embeddings</h3>
+                <p>What is the primary advantage of using pre-trained word embeddings?</p>
+                <div class="options">
+                    <p>a) They require more training data</p>
+                    <p>b) They capture semantic relationships learned from large corpora</p>
+                    <p>c) They increase model complexity</p>
+                    <p>d) They slow down training</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(48)">Show Answer</button>
+                <div class="answer" id="answer48">
+                    <strong>Answer: b) They capture semantic relationships learned from large corpora</strong><br>
+                    Explanation: Pre-trained embeddings encode semantic and syntactic relationships learned from massive amounts of text data.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Interpretability</h3>
+                <p>What is SHAP (SHapley Additive exPlanations)?</p>
+                <div class="options">
+                    <p>a) A type of neural network layer</p>
+                    <p>b) A method for explaining model predictions</p>
+                    <p>c) A data preprocessing technique</p>
+                    <p>d) A optimization algorithm</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(49)">Show Answer</button>
+                <div class="answer" id="answer49">
+                    <strong>Answer: b) A method for explaining model predictions</strong><br>
+                    Explanation: SHAP is a game-theoretic approach to explain the output of machine learning models.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Scaling Laws</h3>
+                <p>What do scaling laws in deep learning describe?</p>
+                <div class="options">
+                    <p>a) How model performance scales with dataset size and model parameters</p>
+                    <p>b) How to scale models across multiple GPUs</p>
+                    <p>c) How to scale learning rates during training</p>
+                    <p>d) How to scale data preprocessing pipelines</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(50)">Show Answer</button>
+                <div class="answer" id="answer50">
+                    <strong>Answer: a) How model performance scales with dataset size and model parameters</strong><br>
+                    Explanation: Scaling laws show that model performance improves predictably as you increase model size and training data.
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Extended Practice Questions (51-100)</h2>
+            <p>Additional practice questions covering advanced topics in AI, ML, and LLM technologies.</p>
+
+            <div class="question">
+                <h3>Neural Architecture Search</h3>
+                <p>What is Neural Architecture Search (NAS)?</p>
+                <div class="options">
+                    <p>a) A method to search for optimal neural network architectures automatically</p>
+                    <p>b) A technique for searching text within neural networks</p>
+                    <p>c) A way to find lost neural network files</p>
+                    <p>d) A search algorithm for neural data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(51)">Show Answer</button>
+                <div class="answer" id="answer51">
+                    <strong>Answer: a) A method to search for optimal neural network architectures automatically</strong><br>
+                    Explanation: NAS uses algorithms to automatically find the best neural network architecture for a given task.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Knowledge Distillation</h3>
+                <p>What is the main benefit of knowledge distillation?</p>
+                <div class="options">
+                    <p>a) Creating smaller, faster models with similar performance to larger models</p>
+                    <p>b) Distilling water from neural networks</p>
+                    <p>c) Teaching models to forget information</p>
+                    <p>d) Converting models to different formats</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(52)">Show Answer</button>
+                <div class="answer" id="answer52">
+                    <strong>Answer: a) Creating smaller, faster models with similar performance to larger models</strong><br>
+                    Explanation: Knowledge distillation transfers knowledge from a large "teacher" model to a smaller "student" model.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Federated Learning</h3>
+                <p>What is federated learning?</p>
+                <div class="options">
+                    <p>a) Learning from data distributed across multiple devices without centralizing it</p>
+                    <p>b) A method for learning multiple languages simultaneously</p>
+                    <p>c) Training models on federated databases</p>
+                    <p>d) A type of ensemble learning</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(53)">Show Answer</button>
+                <div class="answer" id="answer53">
+                    <strong>Answer: a) Learning from data distributed across multiple devices without centralizing it</strong><br>
+                    Explanation: Federated learning enables training models on decentralized data while preserving privacy.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Contrastive Learning</h3>
+                <p>What is contrastive learning?</p>
+                <div class="options">
+                    <p>a) Learning by comparing similar and dissimilar examples</p>
+                    <p>b) A method for learning in low-contrast environments</p>
+                    <p>c) Comparing different learning algorithms</p>
+                    <p>d) Learning through contrasting colors</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(54)">Show Answer</button>
+                <div class="answer" id="answer54">
+                    <strong>Answer: a) Learning by comparing similar and dissimilar examples</strong><br>
+                    Explanation: Contrastive learning learns representations by maximizing agreement between similar instances and minimizing it for dissimilar ones.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Meta-Learning</h3>
+                <p>What is meta-learning?</p>
+                <div class="options">
+                    <p>a) Learning about learning algorithms</p>
+                    <p>b) Learning from metadata</p>
+                    <p>c) A type of ensemble method</p>
+                    <p>d) Learning multiple tasks simultaneously</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(55)">Show Answer</button>
+                <div class="answer" id="answer55">
+                    <strong>Answer: a) Learning about learning algorithms</strong><br>
+                    Explanation: Meta-learning, or "learning to learn," focuses on developing algorithms that can learn new tasks quickly.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Few-Shot Learning</h3>
+                <p>What is few-shot learning?</p>
+                <div class="options">
+                    <p>a) Learning from very small datasets</p>
+                    <p>b) A type of unsupervised learning</p>
+                    <p>c) Learning with limited computational resources</p>
+                    <p>d) A method for learning multiple languages</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(56)">Show Answer</button>
+                <div class="answer" id="answer56">
+                    <strong>Answer: a) Learning from very small datasets</strong><br>
+                    Explanation: Few-shot learning enables models to learn new concepts from just a few examples.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Self-Supervised Learning</h3>
+                <p>How does self-supervised learning differ from supervised learning?</p>
+                <div class="options">
+                    <p>a) It doesn't require labeled data</p>
+                    <p>b) It requires more computational resources</p>
+                    <p>c) It only works with images</p>
+                    <p>d) It requires human supervision</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(57)">Show Answer</button>
+                <div class="answer" id="answer57">
+                    <strong>Answer: a) It doesn't require labeled data</strong><br>
+                    Explanation: Self-supervised learning creates its own labels from the data structure, eliminating the need for manual labeling.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Multimodal Learning</h3>
+                <p>What is multimodal learning?</p>
+                <div class="options">
+                    <p>a) Learning from multiple data modalities (text, images, audio, etc.)</p>
+                    <p>b) Learning in multiple languages</p>
+                    <p>c) Using multiple neural network layers</p>
+                    <p>d) Learning multiple tasks at once</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(58)">Show Answer</button>
+                <div class="answer" id="answer58">
+                    <strong>Answer: a) Learning from multiple data modalities (text, images, audio, etc.)</strong><br>
+                    Explanation: Multimodal learning integrates information from different types of data to improve understanding and performance.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Adversarial Training</h3>
+                <p>What is adversarial training?</p>
+                <div class="options">
+                    <p>a) Training models to compete against each other</p>
+                    <p>b) Training models to resist adversarial attacks</p>
+                    <p>c) A competitive training method</p>
+                    <p>d) Training with adversarial examples</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(59)">Show Answer</button>
+                <div class="answer" id="answer59">
+                    <strong>Answer: b) Training models to resist adversarial attacks</strong><br>
+                    Explanation: Adversarial training improves model robustness by training on adversarial examples designed to fool the model.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Autoencoders</h3>
+                <p>What is the primary purpose of an autoencoder?</p>
+                <div class="options">
+                    <p>a) To generate new data</p>
+                    <p>b) To learn efficient data representations</p>
+                    <p>c) To classify data</p>
+                    <p>d) To predict future values</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(60)">Show Answer</button>
+                <div class="answer" id="answer60">
+                    <strong>Answer: b) To learn efficient data representations</strong><br>
+                    Explanation: Autoencoders learn compressed representations of input data through an encoder-decoder architecture.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Generative Adversarial Networks</h3>
+                <p>How do GANs work?</p>
+                <div class="options">
+                    <p>a) Two networks compete: generator creates fake data, discriminator distinguishes real from fake</p>
+                    <p>b) One network generates data while another evaluates it</p>
+                    <p>c) Multiple networks work together to generate data</p>
+                    <p>d) A single network that both generates and discriminates</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(61)">Show Answer</button>
+                <div class="answer" id="answer61">
+                    <strong>Answer: a) Two networks compete: generator creates fake data, discriminator distinguishes real from fake</strong><br>
+                    Explanation: GANs consist of a generator that creates fake data and a discriminator that tries to distinguish real from fake data.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Diffusion Models</h3>
+                <p>What is the key idea behind diffusion models?</p>
+                <div class="options">
+                    <p>a) Gradually adding and removing noise to learn data distribution</p>
+                    <p>b) Diffusing information through neural networks</p>
+                    <p>c) Using differential equations for modeling</p>
+                    <p>d) Modeling data as diffusing particles</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(62)">Show Answer</button>
+                <div class="answer" id="answer62">
+                    <strong>Answer: a) Gradually adding and removing noise to learn data distribution</strong><br>
+                    Explanation: Diffusion models learn to generate data by reversing a process that gradually adds noise to the data.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Transformer Variants</h3>
+                <p>What is the main difference between BERT and GPT models?</p>
+                <div class="options">
+                    <p>a) BERT is encoder-only, GPT is decoder-only</p>
+                    <p>b) BERT uses self-attention, GPT uses recurrent layers</p>
+                    <p>c) BERT is for generation, GPT is for understanding</p>
+                    <p>d) BERT is older, GPT is newer</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(63)">Show Answer</button>
+                <div class="answer" id="answer63">
+                    <strong>Answer: a) BERT is encoder-only, GPT is decoder-only</strong><br>
+                    Explanation: BERT uses only the encoder for understanding tasks, while GPT uses only the decoder for generation tasks.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Parallelism</h3>
+                <p>What is model parallelism?</p>
+                <div class="options">
+                    <p>a) Splitting the model across multiple devices</p>
+                    <p>b) Training multiple models simultaneously</p>
+                    <p>c) Using parallel processing for data loading</p>
+                    <p>d) Running models on parallel universes</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(64)">Show Answer</button>
+                <div class="answer" id="answer64">
+                    <strong>Answer: a) Splitting the model across multiple devices</strong><br>
+                    Explanation: Model parallelism distributes different parts of a neural network across multiple GPUs or devices.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Zero-Shot Learning</h3>
+                <p>What is zero-shot learning?</p>
+                <div class="options">
+                    <p>a) Learning without any training data</p>
+                    <p>b) Learning new tasks without task-specific training examples</p>
+                    <p>c) Learning with zero parameters</p>
+                    <p>d) Learning at zero temperature</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(65)">Show Answer</button>
+                <div class="answer" id="answer65">
+                    <strong>Answer: b) Learning new tasks without task-specific training examples</strong><br>
+                    Explanation: Zero-shot learning enables models to perform tasks they weren't explicitly trained on by leveraging learned representations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Continual Learning</h3>
+                <p>What is continual learning?</p>
+                <div class="options">
+                    <p>a) Learning continuously without breaks</p>
+                    <p>b) Learning new tasks while retaining knowledge of previous tasks</p>
+                    <p>c) Learning from streaming data</p>
+                    <p>d) Continuous model training</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(66)">Show Answer</button>
+                <div class="answer" id="answer66">
+                    <strong>Answer: b) Learning new tasks while retaining knowledge of previous tasks</strong><br>
+                    Explanation: Continual learning addresses catastrophic forgetting by enabling models to learn new information without losing previously acquired knowledge.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Neural Architecture</h3>
+                <p>What are skip connections in neural networks?</p>
+                <div class="options">
+                    <p>a) Connections that skip layers</p>
+                    <p>b) Shortcuts that allow gradient flow</p>
+                    <p>c) Connections to external data sources</p>
+                    <p>d) Links to previous training sessions</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(67)">Show Answer</button>
+                <div class="answer" id="answer67">
+                    <strong>Answer: b) Shortcuts that allow gradient flow</strong><br>
+                    Explanation: Skip connections create shortcuts in the network that help gradients flow more easily during training.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Regularization</h3>
+                <p>What is dropout in neural networks?</p>
+                <div class="options">
+                    <p>a) Removing layers from the network</p>
+                    <p>b) Randomly deactivating neurons during training</p>
+                    <p>c) Reducing learning rate</p>
+                    <p>d) Stopping training early</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(68)">Show Answer</button>
+                <div class="answer" id="answer68">
+                    <strong>Answer: b) Randomly deactivating neurons during training</strong><br>
+                    Explanation: Dropout prevents overfitting by randomly setting a fraction of neurons to zero during training.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Optimization</h3>
+                <p>What is Adam optimizer?</p>
+                <div class="options">
+                    <p>a) A type of neural network</p>
+                    <p>b) An adaptive optimization algorithm</p>
+                    <p>c) A data preprocessing method</p>
+                    <p>d) A regularization technique</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(69)">Show Answer</button>
+                <div class="answer" id="answer69">
+                    <strong>Answer: b) An adaptive optimization algorithm</strong><br>
+                    Explanation: Adam (Adaptive Moment Estimation) is an optimization algorithm that adapts learning rates for each parameter.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Batch Normalization</h3>
+                <p>What is the primary benefit of batch normalization?</p>
+                <div class="options">
+                    <p>a) Increases training speed</p>
+                    <p>b) Stabilizes and accelerates training</p>
+                    <p>c) Reduces model size</p>
+                    <p>d) Improves inference accuracy</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(70)">Show Answer</button>
+                <div class="answer" id="answer70">
+                    <strong>Answer: b) Stabilizes and accelerates training</strong><br>
+                    Explanation: Batch normalization normalizes layer inputs, reducing internal covariate shift and allowing higher learning rates.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Transfer Learning</h3>
+                <p>What is domain adaptation in transfer learning?</p>
+                <div class="options">
+                    <p>a) Adapting models to different programming languages</p>
+                    <p>b) Adapting models trained on one domain to work on a different but related domain</p>
+                    <p>c) Adapting models to different hardware platforms</p>
+                    <p>d) Adapting models to different data formats</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(71)">Show Answer</button>
+                <div class="answer" id="answer71">
+                    <strong>Answer: b) Adapting models trained on one domain to work on a different but related domain</strong><br>
+                    Explanation: Domain adaptation addresses the challenge when training and test data come from different distributions.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Interpretability</h3>
+                <p>What is LIME (Local Interpretable Model-agnostic Explanations)?</p>
+                <div class="options">
+                    <p>a) A type of activation function</p>
+                    <p>b) A method for explaining individual predictions</p>
+                    <p>c) A regularization technique</p>
+                    <p>d) An optimization algorithm</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(72)">Show Answer</button>
+                <div class="answer" id="answer72">
+                    <strong>Answer: b) A method for explaining individual predictions</strong><br>
+                    Explanation: LIME explains individual model predictions by approximating the model locally with an interpretable model.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Imbalance</h3>
+                <p>What is SMOTE (Synthetic Minority Oversampling Technique)?</p>
+                <div class="options">
+                    <p>a) A data compression method</p>
+                    <p>b) A technique for handling imbalanced datasets</p>
+                    <p>c) A type of neural network layer</p>
+                    <p>d) A data visualization tool</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(73)">Show Answer</button>
+                <div class="answer" id="answer73">
+                    <strong>Answer: b) A technique for handling imbalanced datasets</strong><br>
+                    Explanation: SMOTE generates synthetic examples for minority classes to balance imbalanced datasets.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Ensemble Methods</h3>
+                <p>What is bagging in ensemble learning?</p>
+                <div class="options">
+                    <p>a) Training models sequentially</p>
+                    <p>b) Training multiple models on bootstrap samples</p>
+                    <p>c) Training models on different features</p>
+                    <p>d) Training models with different algorithms</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(74)">Show Answer</button>
+                <div class="answer" id="answer74">
+                    <strong>Answer: b) Training multiple models on bootstrap samples</strong><br>
+                    Explanation: Bagging (Bootstrap Aggregating) trains multiple models on different bootstrap samples and combines their predictions.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Dimensionality Reduction</h3>
+                <p>What is t-SNE primarily used for?</p>
+                <div class="options">
+                    <p>a) Speeding up training</p>
+                    <p>b) Visualizing high-dimensional data</p>
+                    <p>c) Reducing memory usage</p>
+                    <p>d) Improving model accuracy</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(75)">Show Answer</button>
+                <div class="answer" id="answer75">
+                    <strong>Answer: b) Visualizing high-dimensional data</strong><br>
+                    Explanation: t-SNE (t-Distributed Stochastic Neighbor Embedding) is a technique for visualizing high-dimensional data in 2D or 3D.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Sequence Models</h3>
+                <p>What is the main advantage of LSTM over vanilla RNN?</p>
+                <div class="options">
+                    <p>a) Faster training</p>
+                    <p>b) Better handling of long-term dependencies</p>
+                    <p>c) Smaller model size</p>
+                    <p>d) Easier implementation</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(76)">Show Answer</button>
+                <div class="answer" id="answer76">
+                    <strong>Answer: b) Better handling of long-term dependencies</strong><br>
+                    Explanation: LSTM (Long Short-Term Memory) networks have gates that control information flow, addressing the vanishing gradient problem.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Computer Vision</h3>
+                <p>What is a convolutional neural network (CNN) primarily designed for?</p>
+                <div class="options">
+                    <p>a) Text processing</p>
+                    <p>b) Image and video processing</p>
+                    <p>c) Audio processing</p>
+                    <p>d) Time series forecasting</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(77)">Show Answer</button>
+                <div class="answer" id="answer77">
+                    <strong>Answer: b) Image and video processing</strong><br>
+                    Explanation: CNNs use convolutional layers to automatically learn spatial hierarchies of features from images.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Reinforcement Learning</h3>
+                <p>What are the main components of a reinforcement learning system?</p>
+                <div class="options">
+                    <p>a) Agent, environment, rewards</p>
+                    <p>b) Encoder, decoder, attention</p>
+                    <p>c) Input, hidden, output layers</p>
+                    <p>d) Training, validation, test sets</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(78)">Show Answer</button>
+                <div class="answer" id="answer78">
+                    <strong>Answer: a) Agent, environment, rewards</strong><br>
+                    Explanation: Reinforcement learning involves an agent that interacts with an environment and receives rewards for actions.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Natural Language Processing</h3>
+                <p>What is word embedding?</p>
+                <div class="options">
+                    <p>a) Converting words to images</p>
+                    <p>b) Converting words to dense vector representations</p>
+                    <p>c) Converting words to audio</p>
+                    <p>d) Converting words to binary code</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(79)">Show Answer</button>
+                <div class="answer" id="answer79">
+                    <strong>Answer: b) Converting words to dense vector representations</strong><br>
+                    Explanation: Word embeddings capture semantic relationships between words in a continuous vector space.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Deployment</h3>
+                <p>What is A/B testing in the context of model deployment?</p>
+                <div class="options">
+                    <p>a) Testing two different models on the same data</p>
+                    <p>b) Testing a model on two different datasets</p>
+                    <p>c) Testing model performance before and after deployment</p>
+                    <p>d) Testing model scalability</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(80)">Show Answer</button>
+                <div class="answer" id="answer80">
+                    <strong>Answer: a) Testing two different models on the same data</strong><br>
+                    Explanation: A/B testing compares the performance of two models (A and B) in production to determine which performs better.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Privacy</h3>
+                <p>What is differential privacy?</p>
+                <div class="options">
+                    <p>a) Ensuring data is stored securely</p>
+                    <p>b) Adding noise to query results to protect individual privacy</p>
+                    <p>c) Encrypting data during transmission</p>
+                    <p>d) Anonymizing user data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(81)">Show Answer</button>
+                <div class="answer" id="answer81">
+                    <strong>Answer: b) Adding noise to query results to protect individual privacy</strong><br>
+                    Explanation: Differential privacy provides mathematical guarantees that individual data points cannot be identified from query results.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Graph Neural Networks</h3>
+                <p>What are graph neural networks (GNNs) designed to handle?</p>
+                <div class="options">
+                    <p>a) Sequential data</p>
+                    <p>b) Image data</p>
+                    <p>c) Graph-structured data</p>
+                    <p>d) Text data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(82)">Show Answer</button>
+                <div class="answer" id="answer82">
+                    <strong>Answer: c) Graph-structured data</strong><br>
+                    Explanation: GNNs are designed to work with data that has graph structure, such as social networks or molecular structures.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>AutoML</h3>
+                <p>What is AutoML?</p>
+                <div class="options">
+                    <p>a) Automatic machine learning</p>
+                    <p>b) A type of car</p>
+                    <p>c) Automated testing framework</p>
+                    <p>d) Automatic code generation</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(83)">Show Answer</button>
+                <div class="answer" id="answer83">
+                    <strong>Answer: a) Automatic machine learning</strong><br>
+                    Explanation: AutoML automates the process of applying machine learning to real-world problems.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Monitoring</h3>
+                <p>What is model drift?</p>
+                <div class="options">
+                    <p>a) When a model becomes slower over time</p>
+                    <p>b) When the data distribution changes from training to deployment</p>
+                    <p>c) When model weights change during training</p>
+                    <p>d) When a model is deployed to multiple servers</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(84)">Show Answer</button>
+                <div class="answer" id="answer84">
+                    <strong>Answer: b) When the data distribution changes from training to deployment</strong><br>
+                    Explanation: Model drift occurs when the relationship between input and output variables changes over time.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Edge Computing</h3>
+                <p>What is edge computing in the context of AI?</p>
+                <div class="options">
+                    <p>a) Computing at the network edge</p>
+                    <p>b) Computing using edge detection algorithms</p>
+                    <p>c) Computing with minimal resources</p>
+                    <p>d) Computing on the boundaries of data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(85)">Show Answer</button>
+                <div class="answer" id="answer85">
+                    <strong>Answer: a) Computing at the network edge</strong><br>
+                    Explanation: Edge computing processes data near the source (edge devices) rather than in centralized data centers.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>MLOps</h3>
+                <p>What does MLOps stand for?</p>
+                <div class="options">
+                    <p>a) Machine Learning Operations</p>
+                    <p>b) Machine Learning Optimization</p>
+                    <p>c) Machine Learning Output</p>
+                    <p>d) Machine Learning Objects</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(86)">Show Answer</button>
+                <div class="answer" id="answer86">
+                    <strong>Answer: a) Machine Learning Operations</strong><br>
+                    Explanation: MLOps applies DevOps principles to machine learning workflows.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Explainable AI</h3>
+                <p>Why is explainable AI (XAI) important?</p>
+                <div class="options">
+                    <p>a) It makes models faster</p>
+                    <p>b) It helps users understand and trust model decisions</p>
+                    <p>c) It reduces model size</p>
+                    <p>d) It improves training speed</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(87)">Show Answer</button>
+                <div class="answer" id="answer87">
+                    <strong>Answer: b) It helps users understand and trust model decisions</strong><br>
+                    Explanation: XAI provides insights into how models make decisions, increasing transparency and trust.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Versioning</h3>
+                <p>What is DVC (Data Version Control)?</p>
+                <div class="options">
+                    <p>a) A type of database</p>
+                    <p>b) A tool for versioning datasets and ML models</p>
+                    <p>c) A data visualization library</p>
+                    <p>d) A data compression algorithm</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(88)">Show Answer</button>
+                <div class="answer" id="answer88">
+                    <strong>Answer: b) A tool for versioning datasets and ML models</strong><br>
+                    Explanation: DVC is an open-source tool for versioning data and ML models, similar to Git for code.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Cloud AI</h3>
+                <p>What is serverless computing in AI?</p>
+                <div class="options">
+                    <p>a) Computing without servers</p>
+                    <p>b) Computing where infrastructure management is abstracted away</p>
+                    <p>c) Computing on local machines</p>
+                    <p>d) Computing without internet</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(89)">Show Answer</button>
+                <div class="answer" id="answer89">
+                    <strong>Answer: b) Computing where infrastructure management is abstracted away</strong><br>
+                    Explanation: Serverless computing allows developers to run code without managing servers, with automatic scaling.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>AI Ethics</h3>
+                <p>What is algorithmic bias?</p>
+                <div class="options">
+                    <p>a) When algorithms are slow</p>
+                    <p>b) When algorithms produce unfair or discriminatory outcomes</p>
+                    <p>c) When algorithms use biased data</p>
+                    <p>d) When algorithms are complex</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(90)">Show Answer</button>
+                <div class="answer" id="answer90">
+                    <strong>Answer: b) When algorithms produce unfair or discriminatory outcomes</strong><br>
+                    Explanation: Algorithmic bias occurs when AI systems perpetuate or amplify existing biases in society.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Compression</h3>
+                <p>What is knowledge distillation?</p>
+                <div class="options">
+                    <p>a) Removing knowledge from models</p>
+                    <p>b) Transferring knowledge from large to small models</p>
+                    <p>c) Storing knowledge in databases</p>
+                    <p>d) Teaching models new knowledge</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(91)">Show Answer</button>
+                <div class="answer" id="answer91">
+                    <strong>Answer: b) Transferring knowledge from large to small models</strong><br>
+                    Explanation: Knowledge distillation trains a smaller "student" model to mimic a larger "teacher" model's behavior.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Time Series</h3>
+                <p>What is ARIMA in time series forecasting?</p>
+                <div class="options">
+                    <p>a) A type of neural network</p>
+                    <p>b) A statistical method for time series analysis</p>
+                    <p>c) A data storage format</p>
+                    <p>d) A visualization technique</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(92)">Show Answer</button>
+                <div class="answer" id="answer92">
+                    <strong>Answer: b) A statistical method for time series analysis</strong><br>
+                    Explanation: ARIMA (AutoRegressive Integrated Moving Average) is a statistical model for time series forecasting.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Anomaly Detection</h3>
+                <p>What is isolation forest?</p>
+                <div class="options">
+                    <p>a) A type of random forest</p>
+                    <p>b) An algorithm for anomaly detection</p>
+                    <p>c) A data isolation technique</p>
+                    <p>d) A forest management algorithm</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(93)">Show Answer</button>
+                <div class="answer" id="answer93">
+                    <strong>Answer: b) An algorithm for anomaly detection</strong><br>
+                    Explanation: Isolation Forest isolates anomalies by randomly partitioning data and identifying points that require fewer partitions to isolate.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Model Interpretability</h3>
+                <p>What is feature importance in machine learning?</p>
+                <div class="options">
+                    <p>a) The cost of implementing features</p>
+                    <p>b) A measure of how much each feature contributes to model predictions</p>
+                    <p>c) The order in which features are processed</p>
+                    <p>d) The importance of feature engineering</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(94)">Show Answer</button>
+                <div class="answer" id="answer94">
+                    <strong>Answer: b) A measure of how much each feature contributes to model predictions</strong><br>
+                    Explanation: Feature importance quantifies the contribution of each input feature to the model's predictive performance.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Data Quality</h3>
+                <p>What is data lineage?</p>
+                <div class="options">
+                    <p>a) The origin and processing history of data</p>
+                    <p>b) The quality of data sources</p>
+                    <p>c) The age of data</p>
+                    <p>d) The size of datasets</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(95)">Show Answer</button>
+                <div class="answer" id="answer95">
+                    <strong>Answer: a) The origin and processing history of data</strong><br>
+                    Explanation: Data lineage tracks how data flows through systems, including transformations, sources, and destinations.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Cloud Computing</h3>
+                <p>What is containerization in the context of deploying AI applications?</p>
+                <div class="options">
+                    <p>a) Storing data in containers</p>
+                    <p>b) Packaging applications and dependencies into portable containers</p>
+                    <p>c) Containing model complexity</p>
+                    <p>d) Limiting resource usage</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(96)">Show Answer</button>
+                <div class="answer" id="answer96">
+                    <strong>Answer: b) Packaging applications and dependencies into portable containers</strong><br>
+                    Explanation: Containerization (e.g., Docker) packages applications with all dependencies for consistent deployment across environments.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>AI Safety</h3>
+                <p>What is robustness in AI systems?</p>
+                <div class="options">
+                    <p>a) The speed of AI systems</p>
+                    <p>b) The ability to maintain performance under varying conditions</p>
+                    <p>c) The complexity of AI models</p>
+                    <p>d) The safety features of AI systems</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(97)">Show Answer</button>
+                <div class="answer" id="answer97">
+                    <strong>Answer: b) The ability to maintain performance under varying conditions</strong><br>
+                    Explanation: Robustness refers to how well AI systems perform when faced with unexpected inputs, adversarial attacks, or distribution shifts.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Machine Learning Lifecycle</h3>
+                <p>What is the typical first step in the machine learning pipeline?</p>
+                <div class="options">
+                    <p>a) Model training</p>
+                    <p>b) Data collection and preprocessing</p>
+                    <p>c) Model deployment</p>
+                    <p>d) Performance evaluation</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(98)">Show Answer</button>
+                <div class="answer" id="answer98">
+                    <strong>Answer: b) Data collection and preprocessing</strong><br>
+                    Explanation: The ML pipeline typically starts with collecting and preprocessing data before any modeling work.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>AI Governance</h3>
+                <p>What is AI governance?</p>
+                <div class="options">
+                    <p>a) Controlling AI systems</p>
+                    <p>b) The framework for managing AI development, deployment, and use</p>
+                    <p>c) AI system performance monitoring</p>
+                    <p>d) AI model optimization</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(99)">Show Answer</button>
+                <div class="answer" id="answer99">
+                    <strong>Answer: b) The framework for managing AI development, deployment, and use</strong><br>
+                    Explanation: AI governance encompasses policies, processes, and controls for responsible AI development and deployment.
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>Future of AI</h3>
+                <p>What is artificial general intelligence (AGI)?</p>
+                <div class="options">
+                    <p>a) AI that can perform any intellectual task that humans can</p>
+                    <p>b) AI specialized for general tasks</p>
+                    <p>c) AI that generates artificial content</p>
+                    <p>d) AI that works with general data</p>
+                </div>
+                <button class="show-answer" onclick="toggleAnswer(100)">Show Answer</button>
+                <div class="answer" id="answer100">
+                    <strong>Answer: a) AI that can perform any intellectual task that humans can</strong><br>
+                    Explanation: AGI refers to AI systems that possess the ability to understand, learn, and apply intelligence across a wide range of tasks at human level.
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Detailed Course Objectives Explanations</h2>
+            <p>This section provides detailed explanations of key NVIDIA course objectives related to transformers, LLMs, and NLP applications.</p>
+
+            <div class="course-ref">
+                <h3>1. How Transformers are Used as Basic Building Blocks of Modern LLMs for NLP Applications</h3>
+                <p><strong>Core Concept:</strong> Transformers are the fundamental architecture powering modern Large Language Models (LLMs). Unlike traditional recurrent neural networks (RNNs) that process sequences sequentially, transformers use self-attention mechanisms to process entire sequences in parallel.</p>
+
+                <p><strong>Key Components:</strong></p>
+                <ul>
+                    <li><strong>Self-Attention Mechanism:</strong> Allows each token in a sequence to attend to all other tokens simultaneously, capturing long-range dependencies</li>
+                    <li><strong>Multi-Head Attention:</strong> Multiple attention heads learn different types of relationships between tokens</li>
+                    <li><strong>Positional Encoding:</strong> Adds position information since transformers don't have inherent sequence ordering</li>
+                    <li><strong>Feed-Forward Networks:</strong> Process attention outputs through fully connected layers</li>
+                    <li><strong>Layer Normalization and Residual Connections:</strong> Enable stable training of deep networks</li>
+                </ul>
+
+                <p><strong>NLP Applications:</strong> Transformers excel at tasks like machine translation, text summarization, question answering, and text generation because they can model complex linguistic relationships and long-range dependencies effectively.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>2. How Transformer-Based LLMs Manipulate, Analyze, and Generate Text-Based Data</h3>
+                <p><strong>Text Manipulation:</strong> LLMs can perform various text transformations including:</p>
+                <ul>
+                    <li><strong>Tokenization:</strong> Breaking text into meaningful units (words, subwords, or characters)</li>
+                    <li><strong>Embedding:</strong> Converting tokens into dense vector representations</li>
+                    <li><strong>Sequence Processing:</strong> Applying attention mechanisms to understand context</li>
+                    <li><strong>Output Generation:</strong> Producing coherent text through autoregressive decoding</li>
+                </ul>
+
+                <p><strong>Text Analysis:</strong> LLMs analyze text by:</p>
+                <ul>
+                    <li>Understanding semantic meaning and context</li>
+                    <li>Identifying relationships between concepts</li>
+                    <li>Detecting patterns and themes</li>
+                    <li>Extracting key information and entities</li>
+                </ul>
+
+                <p><strong>Text Generation:</strong> Modern LLMs generate human-like text through:</p>
+                <ul>
+                    <li><strong>Autoregressive Prediction:</strong> Predicting next tokens based on previous context</li>
+                    <li><strong>Temperature Sampling:</strong> Controlling randomness in generation</li>
+                    <li><strong>Top-k/Top-p Sampling:</strong> Limiting vocabulary for more coherent outputs</li>
+                    <li><strong>Beam Search:</strong> Exploring multiple generation paths for optimal results</li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>3. Leveraging Pre-trained LLMs for NLP Tasks</h3>
+                <p><strong>Token Classification:</strong> Assigning labels to individual tokens in a sequence, commonly used for:</p>
+                <ul>
+                    <li>Named Entity Recognition (NER) - identifying persons, organizations, locations</li>
+                    <li>Part-of-Speech (POS) tagging - classifying grammatical categories</li>
+                    <li>Chunking - grouping tokens into syntactic units</li>
+                </ul>
+
+                <p><strong>Text Classification:</strong> Categorizing entire documents or sentences into predefined classes such as:</p>
+                <ul>
+                    <li>Sentiment analysis (positive/negative/neutral)</li>
+                    <li>Topic classification (sports, politics, technology)</li>
+                    <li>Language detection</li>
+                    <li>Spam detection</li>
+                </ul>
+
+                <p><strong>Summarization:</strong> Condensing long documents into shorter, coherent summaries using:</p>
+                <ul>
+                    <li>Extractive methods - selecting important sentences</li>
+                    <li>Abstractive methods - generating new text that captures key ideas</li>
+                    <li>Query-focused summarization - answering specific questions</li>
+                </ul>
+
+                <p><strong>Question Answering:</strong> Providing accurate answers to questions by:</p>
+                <ul>
+                    <li>Understanding question intent and context</li>
+                    <li>Retrieving relevant information from knowledge sources</li>
+                    <li>Generating concise, accurate responses</li>
+                    <li>Handling both extractive and generative QA tasks</li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>4. How Self-Supervision Improves Transformer Architecture in BERT, Megatron, and Other Variants</h3>
+                <p><strong>Self-Supervised Learning:</strong> Training models without explicit labels by creating supervision signals from the data itself.</p>
+
+                <p><strong>BERT (Bidirectional Encoder Representations from Transformers):</strong></p>
+                <ul>
+                    <li><strong>Masked Language Modeling (MLM):</strong> Randomly masks tokens and predicts them based on context</li>
+                    <li><strong>Next Sentence Prediction (NSP):</strong> Predicts whether two sentences are consecutive</li>
+                    <li><strong>Bidirectional Context:</strong> Considers both left and right context for each token</li>
+                </ul>
+
+                <p><strong>Megatron and Other Variants:</strong></p>
+                <ul>
+                    <li><strong>Causal Language Modeling:</strong> Predicts next tokens based on previous context (GPT-style)</li>
+                    <li><strong>Span Corruption:</strong> Masks contiguous spans of text for more efficient pre-training</li>
+                    <li><strong>Multi-Task Learning:</strong> Combines multiple self-supervised objectives</li>
+                </ul>
+
+                <p><strong>Benefits for NLP:</strong></p>
+                <ul>
+                    <li>Learns rich language representations without labeled data</li>
+                    <li>Captures nuanced linguistic patterns and world knowledge</li>
+                    <li>Enables few-shot and zero-shot learning capabilities</li>
+                    <li>Provides better generalization to downstream tasks</li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>5. Using cuDF to Accelerate Data Operations</h3>
+                <p><strong>cuDF Overview:</strong> NVIDIA's GPU-accelerated DataFrame library that provides pandas-like API for high-performance data manipulation.</p>
+
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li><strong>GPU Acceleration:</strong> Performs operations on NVIDIA GPUs for massive speedups</li>
+                    <li><strong>Drop-in Replacement:</strong> Compatible API with pandas, Polars, and Dask</li>
+                    <li><strong>Memory Efficiency:</strong> Optimized memory management for large datasets</li>
+                    <li><strong>Integration:</strong> Works seamlessly with other RAPIDS libraries</li>
+                </ul>
+
+                <p><strong>Performance Benefits:</strong></p>
+                <ul>
+                    <li>10-100x faster than CPU-based pandas for many operations</li>
+                    <li>Handles datasets that don't fit in CPU memory</li>
+                    <li>Accelerates ETL pipelines and data preprocessing</li>
+                    <li>Enables interactive analysis of massive datasets</li>
+                </ul>
+
+                <p><strong>Use Cases:</strong> Data cleaning, filtering, aggregation, joins, and complex transformations on datasets of any size.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>6. Machine Learning Algorithms with XGBoost</h3>
+                <p><strong>XGBoost Overview:</strong> Extreme Gradient Boosting - a scalable, distributed gradient boosting library.</p>
+
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li><strong>Gradient Boosting:</strong> Builds ensemble of weak learners (decision trees)</li>
+                    <li><strong>Regularization:</strong> Prevents overfitting through L1/L2 regularization</li>
+                    <li><strong>Parallel Processing:</strong> Distributed training across multiple cores/machines</li>
+                    <li><strong>Tree Pruning:</strong> Uses depth-first and breadth-first pruning strategies</li>
+                </ul>
+
+                <p><strong>Applications:</strong></p>
+                <ul>
+                    <li>Classification problems (binary and multi-class)</li>
+                    <li>Regression tasks</li>
+                    <li>Ranking problems</li>
+                    <li>Recommendation systems</li>
+                </ul>
+
+                <p><strong>Advantages:</strong> High accuracy, handles missing values, built-in cross-validation, and excellent performance on structured data.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>7. Deploying Models with Triton Inference Server</h3>
+                <p><strong>Triton Overview:</strong> NVIDIA's open-source inference serving software for deploying AI models at scale.</p>
+
+                <p><strong>Key Capabilities:</strong></p>
+                <ul>
+                    <li><strong>Multi-Framework Support:</strong> TensorFlow, PyTorch, ONNX, TensorRT, and more</li>
+                    <li><strong>Concurrent Model Execution:</strong> Runs multiple models simultaneously</li>
+                    <li><strong>Dynamic Batching:</strong> Automatically batches requests for optimal throughput</li>
+                    <li><strong>Model Versioning:</strong> Supports A/B testing and rolling updates</li>
+                </ul>
+
+                <p><strong>Performance Optimizations:</strong></p>
+                <ul>
+                    <li>GPU acceleration for inference</li>
+                    <li>Model optimization and quantization</li>
+                    <li>Load balancing across multiple GPUs</li>
+                    <li>Real-time performance monitoring</li>
+                </ul>
+
+                <p><strong>Production Features:</strong> Health checks, metrics collection, and integration with Kubernetes for orchestration.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>8. Graph Algorithms with NetworkX and cuGraph</h3>
+                <p><strong>NetworkX:</strong> Python library for studying graphs and networks.</p>
+                <ul>
+                    <li>Comprehensive graph algorithms (shortest paths, centrality measures, clustering)</li>
+                    <li>Support for directed/undirected, weighted/unweighted graphs</li>
+                    <li>Integration with other scientific Python libraries</li>
+                    <li>Built-in graph generators and visualization tools</li>
+                </ul>
+
+                <p><strong>cuGraph:</strong> NVIDIA's GPU-accelerated graph analytics library.</p>
+                <ul>
+                    <li>RAPIDS component for GPU-accelerated graph operations</li>
+                    <li>Drop-in replacement for NetworkX with GPU acceleration</li>
+                    <li>Handles massive graphs that don't fit in CPU memory</li>
+                    <li>Parallel algorithms optimized for GPU architecture</li>
+                </ul>
+
+                <p><strong>Applications:</strong> Social network analysis, recommendation systems, fraud detection, transportation networks, and biological networks.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>9. HuggingFace Model Repository and Transformers API</h3>
+                <p><strong>HuggingFace Hub:</strong> Largest collection of pre-trained models and datasets for NLP and computer vision.</p>
+
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li><strong>Model Repository:</strong> Thousands of pre-trained models for various tasks</li>
+                    <li><strong>Datasets Hub:</strong> Curated datasets for training and evaluation</li>
+                    <li><strong>Model Cards:</strong> Documentation and usage examples for each model</li>
+                    <li><strong>Community Features:</strong> Sharing, forking, and collaboration tools</li>
+                </ul>
+
+                <p><strong>Transformers API:</strong></p>
+                <ul>
+                    <li><strong>Unified Interface:</strong> Consistent API across different model architectures</li>
+                    <li><strong>Auto Classes:</strong> Automatic model and tokenizer loading</li>
+                    <li><strong>Pipeline API:</strong> High-level interface for common NLP tasks</li>
+                    <li><strong>Training Scripts:</strong> Ready-to-use training and fine-tuning scripts</li>
+                </ul>
+
+                <p><strong>Benefits:</strong> Democratizes access to state-of-the-art models, enables rapid prototyping, and supports both research and production use cases.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>10. Encoder Models for Semantic Analysis and Classification</h3>
+                <p><strong>Encoder-Only Models:</strong> Transformer models that only use the encoder part (like BERT, RoBERTa).</p>
+
+                <p><strong>Semantic Analysis:</strong></p>
+                <ul>
+                    <li><strong>Sentence Embeddings:</strong> Convert sentences to fixed-dimensional vectors</li>
+                    <li><strong>Semantic Similarity:</strong> Measure similarity between texts</li>
+                    <li><strong>Text Clustering:</strong> Group similar documents together</li>
+                    <li><strong>Information Retrieval:</strong> Find relevant documents for queries</li>
+                </ul>
+
+                <p><strong>Embedding Tasks:</strong></p>
+                <ul>
+                    <li><strong>Word Embeddings:</strong> Context-aware word representations</li>
+                    <li><strong>Sentence Embeddings:</strong> Capture sentence-level semantics</li>
+                    <li><strong>Document Embeddings:</strong> Represent entire documents</li>
+                </ul>
+
+                <p><strong>Zero-Shot Classification:</strong> Classify text into categories without task-specific training by using natural language descriptions of classes.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>11. Decoder-Style Models for Text Generation</h3>
+                <p><strong>Decoder-Only Models:</strong> Transformer models that only use the decoder part (like GPT series).</p>
+
+                <p><strong>Text Generation Capabilities:</strong></p>
+                <ul>
+                    <li><strong>Autoregressive Generation:</strong> Generate text token by token</li>
+                    <li><strong>Conditional Generation:</strong> Generate text based on prompts or conditions</li>
+                    <li><strong>Style Transfer:</strong> Generate text in different styles or tones</li>
+                    <li><strong>Format Control:</strong> Generate structured outputs (JSON, code, etc.)</li>
+                </ul>
+
+                <p><strong>Modalities and Formats:</strong></p>
+                <ul>
+                    <li><strong>Code Generation:</strong> Writing programming code from natural language descriptions</li>
+                    <li><strong>Creative Writing:</strong> Stories, poems, and creative content</li>
+                    <li><strong>Structured Data:</strong> Generating JSON, XML, or other structured formats</li>
+                    <li><strong>Multilingual Content:</strong> Generating content in multiple languages</li>
+                </ul>
+
+                <p><strong>Advanced Features:</strong> Few-shot learning, chain-of-thought reasoning, and instruction following.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>12. LangChain and LangGraph for Data Pipelines</h3>
+                <p><strong>LangChain:</strong> Framework for developing applications powered by language models.</p>
+
+                <p><strong>Core Components:</strong></p>
+                <ul>
+                    <li><strong>LLM Wrappers:</strong> Unified interface to different language models</li>
+                    <li><strong>Prompt Templates:</strong> Reusable prompt engineering patterns</li>
+                    <li><strong>Chains:</strong> Sequences of LLM calls and processing steps</li>
+                    <li><strong>Memory:</strong> Maintaining context across conversations</li>
+                    <li><strong>Agents:</strong> LLMs that can use tools and make decisions</li>
+                </ul>
+
+                <p><strong>LangGraph:</strong> Extension of LangChain for building complex, stateful workflows.</p>
+
+                <p><strong>Key Features:</strong></p>
+                <ul>
+                    <li><strong>Graph-Based Architecture:</strong> Model applications as graphs of nodes and edges</li>
+                    <li><strong>State Management:</strong> Handle complex state transitions</li>
+                    <li><strong>Conditional Logic:</strong> Implement branching and looping logic</li>
+                    <li><strong>Human-in-the-Loop:</strong> Incorporate human feedback and intervention</li>
+                </ul>
+
+                <p><strong>Applications:</strong> Chatbots, data analysis pipelines, autonomous agents, and complex multi-step workflows.</p>
+            </div>
+
+            <div class="course-ref">
+                <h3>13. Managing Inference Challenges and Model Deployment</h3>
+                <p><strong>Inference Challenges:</strong></p>
+                <ul>
+                    <li><strong>Latency:</strong> Minimizing response time for real-time applications</li>
+                    <li><strong>Throughput:</strong> Maximizing number of requests processed per second</li>
+                    <li><strong>Memory Usage:</strong> Optimizing memory footprint for deployment</li>
+                    <li><strong>Accuracy vs. Speed Trade-offs:</strong> Balancing performance and efficiency</li>
+                </ul>
+
+                <p><strong>Optimization Techniques:</strong></p>
+                <ul>
+                    <li><strong>Quantization:</strong> Reducing model precision (FP32 → FP16 → INT8)</li>
+                    <li><strong>Pruning:</strong> Removing unnecessary weights and connections</li>
+                    <li><strong>Knowledge Distillation:</strong> Training smaller models to mimic larger ones</li>
+                    <li><strong>Model Parallelism:</strong> Distributing models across multiple GPUs</li>
+                </ul>
+
+                <p><strong>Deployment Strategies:</strong></p>
+                <ul>
+                    <li><strong>Edge Deployment:</strong> Running models on edge devices</li>
+                    <li><strong>Cloud Deployment:</strong> Scalable cloud-based inference</li>
+                    <li><strong>Hybrid Approaches:</strong> Combining edge and cloud computing</li>
+                    <li><strong>A/B Testing:</strong> Gradual rollout and performance comparison</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Internet Resources and Study Materials</h2>
+            <p>Access official NVIDIA certification resources, study guides, online courses, and additional learning materials to enhance your preparation.</p>
+
+            <div class="course-ref">
+                <h3>Official NVIDIA Certification Resources</h3>
+                <ul>
+                    <li><strong>Generative AI LLMs Professional Certification:</strong> <a href="https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/" target="_blank">Official Certification Page</a></li>
+                    <li><strong>Study Guide:</strong> <a href="https://nvdam.widen.net/s/tcrdnfvgqv/nvt-certification-study-guide-gen-ai-llm-professional-certification" target="_blank">Download Official Study Guide (PDF)</a></li>
+                    <li><strong>Exam Registration:</strong> <a href="https://www.certiverse.com/#/checkout/nvidia/store-exam/NCP-GENL" target="_blank">Register for NCP-GENL Exam ($200)</a></li>
+                    <li><strong>Certification FAQ:</strong> <a href="https://www.nvidia.com/en-us/learn/certification/#faq" target="_blank">Exam Policies and FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>NVIDIA Learning Path Courses</h3>
+                <p><strong>Recommended Course Sequence for Certification:</strong></p>
+                <ul>
+                    <li><strong>Building RAG Agents With LLMs:</strong> <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1" target="_blank">Self-Paced Course ($90, 8 hours)</a></li>
+                    <li><strong>Adding New Knowledge to LLMs:</strong> <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-26+V1" target="_blank">Instructor-Led Workshop ($500, 8 hours)</a></li>
+                    <li><strong>Model Parallelism: Building and Deploying Large Neural Networks:</strong> <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-07+V1" target="_blank">Instructor-Led Workshop ($500, 8 hours)</a></li>
+                    <li><strong>Deploying RAG Pipelines for Production at Scale:</strong> <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-18+V1" target="_blank">Self-Paced Course ($500, 8 hours)</a></li>
+                    <li><strong>Optimizing CUDA ML Codes With NVIDIA Nsight's Profiling Tools:</strong> <a href="https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-AC-03+V2" target="_blank">Self-Paced Course ($30, 4 hours)</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>Flashcards and Quiz Platforms</h3>
+                <ul>
+                    <li><strong>Quizlet:</strong> <a href="https://quizlet.com/search?q=NVIDIA+Generative+AI+LLM" target="_blank">Search for NVIDIA Gen AI LLM Flashcards</a></li>
+                    <li><strong>Anki:</strong> <a href="https://ankiweb.net/shared/decks/generative%20ai" target="_blank">Generative AI Flashcard Decks</a></li>
+                    <li><strong>Brainscape:</strong> <a href="https://www.brainscape.com/subjects/machine-learning" target="_blank">Machine Learning & AI Flashcards</a></li>
+                    <li><strong>Cram:</strong> <a href="https://www.cram.com/search?query=nvidia+certification" target="_blank">NVIDIA Certification Study Cards</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>Online Learning Platforms</h3>
+                <ul>
+                    <li><strong>Coursera - Deep Learning Specialization:</strong> <a href="https://www.coursera.org/specializations/deep-learning" target="_blank">Andrew Ng's Deep Learning Course</a></li>
+                    <li><strong>edX - AI & Data Science:</strong> <a href="https://www.edx.org/learn/artificial-intelligence" target="_blank">AI and Machine Learning Courses</a></li>
+                    <li><strong>Udacity - AI Nanodegree:</strong> <a href="https://www.udacity.com/course/ai-artificial-intelligence-nanodegree--nd898" target="_blank">AI Nanodegree Program</a></li>
+                    <li><strong>DataCamp - Machine Learning:</strong> <a href="https://www.datacamp.com/tracks/machine-learning-scientist-with-python" target="_blank">ML Scientist with Python Track</a></li>
+                    <li><strong>fast.ai - Practical Deep Learning:</strong> <a href="https://course.fast.ai/" target="_blank">Practical Deep Learning for Coders</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>YouTube Channels and Tutorials</h3>
+                <ul>
+                    <li><strong>3Blue1Brown:</strong> <a href="https://www.youtube.com/c/3blue1brown" target="_blank">Neural Networks and Deep Learning Visualizations</a></li>
+                    <li><strong>Two Minute Papers:</strong> <a href="https://www.youtube.com/c/K%C3%A1rolyZsolnai" target="_blank">Latest AI Research Papers Explained</a></li>
+                    <li><strong>Yannic Kilcher:</strong> <a href="https://www.youtube.com/c/YannicKilcher" target="_blank">Deep Learning Paper Reviews</a></li>
+                    <li><strong>AI Coffee Break with Letitia:</strong> <a href="https://www.youtube.com/@AICoffeeBreak" target="_blank">AI/ML Concepts Explained Simply</a></li>
+                    <li><strong>NVIDIA Developer:</strong> <a href="https://www.youtube.com/c/NVIDIADeveloper" target="_blank">NVIDIA AI and Deep Learning Tutorials</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>Practice Exam Platforms</h3>
+                <ul>
+                    <li><strong>ExamTopics:</strong> <a href="https://www.examtopics.com/exams/nvidia/" target="_blank">NVIDIA Certification Practice Exams</a></li>
+                    <li><strong>Whizlabs:</strong> <a href="https://www.whizlabs.com/" target="_blank">AI and ML Certification Practice Tests</a></li>
+                    <li><strong>Tutorials Dojo:</strong> <a href="https://portal.tutorialsdojo.com/" target="_blank">Practice Exams and Study Guides</a></li>
+                    <li><strong>Udemy Practice Tests:</strong> <a href="https://www.udemy.com/topic/machine-learning/practice-test/" target="_blank">ML Practice Exams on Udemy</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>Documentation and References</h3>
+                <ul>
+                    <li><strong>Hugging Face Documentation:</strong> <a href="https://huggingface.co/docs" target="_blank">Transformers, Datasets, and Model Hub</a></li>
+                    <li><strong>PyTorch Documentation:</strong> <a href="https://pytorch.org/docs/stable/" target="_blank">Deep Learning Framework Docs</a></li>
+                    <li><strong>TensorFlow Documentation:</strong> <a href="https://www.tensorflow.org/api_docs" target="_blank">TensorFlow API Reference</a></li>
+                    <li><strong>NVIDIA Deep Learning Docs:</strong> <a href="https://docs.nvidia.com/deeplearning/" target="_blank">NVIDIA AI Framework Documentation</a></li>
+                    <li><strong>scikit-learn User Guide:</strong> <a href="https://scikit-learn.org/stable/user_guide.html" target="_blank">Machine Learning Algorithms</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>Community Forums and Discussion</h3>
+                <ul>
+                    <li><strong>Reddit - r/MachineLearning:</strong> <a href="https://www.reddit.com/r/MachineLearning/" target="_blank">ML Research and Discussion</a></li>
+                    <li><strong>Reddit - r/learnmachinelearning:</strong> <a href="https://www.reddit.com/r/learnmachinelearning/" target="_blank">Learning ML Community</a></li>
+                    <li><strong>Stack Overflow - AI/ML:</strong> <a href="https://stackoverflow.com/questions/tagged/machine-learning" target="_blank">Programming Questions and Answers</a></li>
+                    <li><strong>NVIDIA Developer Forums:</strong> <a href="https://forums.developer.nvidia.com/" target="_blank">NVIDIA GPU and AI Discussions</a></li>
+                    <li><strong>Hugging Face Forums:</strong> <a href="https://discuss.huggingface.co/" target="_blank">Transformers and NLP Discussions</a></li>
+                </ul>
+            </div>
+
+            <div class="course-ref">
+                <h3>⚠️ Important Note: Exam Dumps and Ethical Certification</h3>
+                <div style="background-color: #ffe6e6; border: 1px solid #ff9999; padding: 15px; border-radius: 5px; margin: 10px 0;">
+                    <p><strong>Certification Policy Warning:</strong> Using exam dumps (leaked or unauthorized exam questions) violates NVIDIA's certification policies and terms of service. This can result in:</p>
+                    <ul>
+                        <li>Certification revocation</li>
+                        <li>Permanent ineligibility for NVIDIA certifications</li>
+                        <li>Legal consequences in some jurisdictions</li>
+                    </ul>
+
+                    <p><strong>Instead of exam dumps, focus on legitimate preparation:</strong></p>
+                    <ul>
+                        <li>Complete the official NVIDIA learning path courses</li>
+                        <li>Study the official certification study guide</li>
+                        <li>Practice with authorized sample questions</li>
+                        <li>Gain hands-on experience with the technologies</li>
+                        <li>Join study groups and discussion forums</li>
+                    </ul>
+
+                    <p><strong>Why avoid dumps?</strong> Real certification value comes from understanding concepts, not memorizing questions. Dumps undermine the integrity of certifications and don't prepare you for real-world applications.</p>
+
+                    <p><strong>Official NVIDIA Statement:</strong> "NVIDIA certifications are earned through demonstrated knowledge and skills. Any attempt to circumvent this process undermines the value of NVIDIA certifications for everyone." - <a href="https://www.nvidia.com/en-us/learn/certification/#faq" target="_blank">NVIDIA Certification FAQ</a></p>
+                </div>
+            </div>
+
+            <div class="course-ref">
+                <h3>Additional Study Resources</h3>
+                <ul>
+                    <li><strong>Google AI Blog:</strong> <a href="https://ai.googleblog.com/" target="_blank">Latest AI Research and Tutorials</a></li>
+                    <li><strong>OpenAI Cookbook:</strong> <a href="https://cookbook.openai.com/" target="_blank">Practical AI Implementation Guides</a></li>
+                    <li><strong>DeepMind Blog:</strong> <a href="https://deepmind.google/discover/blog/" target="_blank">Advanced AI Research</a></li>
+                    <li><strong>MIT Technology Review:</strong> <a href="https://www.technologyreview.com/topic/artificial-intelligence/" target="_blank">AI News and Analysis</a></li>
+                    <li><strong>ArXiv AI Papers:</strong> <a href="https://arxiv.org/list/cs.AI/recent" target="_blank">Latest AI Research Papers</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer style="background-color: #76b900; color: white; text-align: center; padding: 20px; margin-top: 40px;">
+        <p style="margin: 0; font-size: 14px;">
+            Prepared by <a href="https://www.linkedin.com/in/pusulurisrinivasa/" target="_blank" style="color: white; text-decoration: underline;">Srini Pusuluri</a>
+        </p>
+    </footer>
+
+    <script>
+        function toggleAnswer(questionNumber) {
+            const answer = document.getElementById('answer' + questionNumber);
+            if (answer.style.display === 'none' || answer.style.display === '') {
+                answer.style.display = 'block';
+            } else {
+                answer.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
